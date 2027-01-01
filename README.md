@@ -13,9 +13,9 @@ toolchain archives so you can get latest Rust anywhere GitHub is reachable.
 
 <!-- stable-metadata-start -->
 - **Platform:** `x86_64-unknown-linux-gnu`
-- **Current stable:** `1.100.1`
-- **Release date:** `2026-12-01`
-- **SHA-256:** `cf0d1dc00dbccc0bc63ec0bdb3da8bafe3e969cb3fbfa36dc5e6205467a50fea`
+- **Current stable:** `1.101.0`
+- **Release date:** `2027-01-01`
+- **SHA-256:** `1ca5a637c974ee38f38baf6d2bc697d87dc9c221579982d00b44a179f67a8858`
 - **Chunks:** `3 x 90M`
 <!-- stable-metadata-end -->
 
@@ -30,13 +30,13 @@ rust-toolchain/
 ├── verify.sh               <- sha256 integrity check
 ├── pack.sh                 <- [local] package a toolchain for upload
 ├── toolchains/
-│   └── 1.100.1/
+│   └── 1.101.0/
 │       ├── manifest.json   <- metadata: version, date, sha256, chunk count
-│       ├── rust-1.100.1.tar.xz.sha256
-│       ├── rust-1.100.1.tar.xz.part000
-│       ├── rust-1.100.1.tar.xz.part001
+│       ├── rust-1.101.0.tar.xz.sha256
+│       ├── rust-1.101.0.tar.xz.part000
+│       ├── rust-1.101.0.tar.xz.part001
 │       └── ...             <- 90MB chunks (GitHub <100MB limit)
-└── stable -> toolchains/1.100.1   <- symlink to current stable
+└── stable -> toolchains/1.101.0   <- symlink to current stable
 ```
 <!-- repo-tree-end -->
 
